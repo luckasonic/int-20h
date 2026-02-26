@@ -81,3 +81,10 @@ outputs/*.png
 outputs/*.jpg
 outputs/*.csv
 !outputs/.gitkeep
+featured_hackathon_int20h_dataset_test.csv
+hackathon_int20h_dataset_test.csv
+notebooks/01_eda_transaction_anomalies.ipynb
+notebooks/02_anomaly_detection_analysis.ipynb
+notebooks/Separeted_Anomalys.ipynb
+notebooks/01_eda_transaction_anomalies.ipynb
+notebooks/01_eda_transaction_anomalies.ipynb
